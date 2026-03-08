@@ -1,0 +1,173 @@
+"use client";
+
+import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
+
+const ContactForm = () => {
+    const [formData, setFormData] = useState({
+        name: "",
+        email: "",
+        phone: "",
+        message: "",
+    });
+
+    const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+    const [errorMessage, setErrorMessage] = useState("");
+
+    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+        setFormData({ ...formData, [e.target.name]: e.target.value });
+    };
+
+    const handleSubmit = async (e: React.FormEvent) => {
+        e.preventDefault();
+        setStatus("loading");
+        setErrorMessage("");
+
+        try {
+            const response = await fetch("/api/contact", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(formData),
+            });
+
+            const data = await response.json();
+
+            if (response.ok) {
+                setStatus("success");
+                setFormData({ name: "", email: "", phone: "", message: "" });
+            } else {
+                setStatus("error");
+                setErrorMessage(data.error || "Failed to send message.");
+            }
+        } catch (error) {
+            console.error(error);
+            setStatus("error");
+            setErrorMessage("Something went wrong. Please try again.");
+        }
+    };
+
+    return (
+        <div className="bg-transparent">
+            <AnimatePresence mode="wait">
+                {status === "success" ? (
+                    <motion.div
+                        key="success"
+                        initial={{ opacity: 0, scale: 0.9 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        exit={{ opacity: 0, scale: 0.9 }}
+                        className="text-center py-12 space-y-6"
+                    >
+                        <div className="w-20 h-20 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                            <CheckCircle size={40} />
+                        </div>
+                        <h3 className="text-3xl font-bold text-slate-900">Message Sent!</h3>
+                        <p className="text-slate-600 max-w-sm mx-auto font-medium">
+                            Thank you for reaching out. A member of our team will contact you shortly.
+                        </p>
+                        <button
+                            onClick={() => setStatus("idle")}
+                            className="font-bold text-primary hover:underline uppercase tracking-widest text-[10px]"
+                        >
+                            Send another message
+                        </button>
+                    </motion.div>
+                ) : (
+                    <motion.form
+                        key="form"
+                        onSubmit={handleSubmit}
+                        className="space-y-8"
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                    >
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div className="space-y-3">
+                                <label className="text-[10px] font-black text-slate-400 px-1 uppercase tracking-[0.2em]">Full Name</label>
+                                <input
+                                    required
+                                    type="text"
+                                    name="name"
+                                    value={formData.name}
+                                    onChange={handleChange}
+                                    placeholder="John Doe"
+                                    className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200"
+                                />
+                            </div>
+                            <div className="space-y-3">
+                                <label className="text-[10px] font-black text-slate-400 px-1 uppercase tracking-[0.2em]">Email Address</label>
+                                <input
+                                    required
+                                    type="email"
+                                    name="email"
+                                    value={formData.email}
+                                    onChange={handleChange}
+                                    placeholder="john@example.com"
+                                    className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200"
+                                />
+                            </div>
+                        </div>
+
+                        <div className="space-y-3">
+                            <label className="text-[10px] font-black text-slate-400 px-1 uppercase tracking-[0.2em]">Phone Number</label>
+                            <input
+                                required
+                                type="tel"
+                                name="phone"
+                                value={formData.phone}
+                                onChange={handleChange}
+                                placeholder="+61 400 000 000"
+                                className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200"
+                            />
+                        </div>
+
+                        <div className="space-y-3">
+                            <label className="text-[10px] font-black text-slate-400 px-1 uppercase tracking-[0.2em]">How can we help?</label>
+                            <textarea
+                                required
+                                name="message"
+                                value={formData.message}
+                                onChange={handleChange}
+                                rows={4}
+                                placeholder="Tell us about your needs..."
+                                className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200 resize-none"
+                            ></textarea>
+                        </div>
+
+                        {status === "error" && (
+                            <motion.div
+                                initial={{ opacity: 0, y: -10 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                className="flex items-center gap-2 text-accent bg-accent/5 p-4 rounded-xl"
+                            >
+                                <AlertCircle size={20} />
+                                <span className="text-sm font-bold">{errorMessage}</span>
+                            </motion.div>
+                        )}
+
+                        <div className="pt-4">
+                            <button
+                                disabled={status === "loading"}
+                                type="submit"
+                                className="group inline-flex items-center gap-4 bg-slate-950 text-white px-10 py-5 rounded-full font-bold text-sm hover:bg-primary transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-70 disabled:scale-100 shadow-xl shadow-slate-900/10"
+                            >
+                                {status === "loading" ? (
+                                    <>
+                                        <Loader2 className="animate-spin" size={20} />
+                                        <span>Sending...</span>
+                                    </>
+                                ) : (
+                                    <>
+                                        <span>Send Message</span>
+                                        <Send size={18} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                                    </>
+                                )}
+                            </button>
+                        </div>
+                    </motion.form>
+                )}
+            </AnimatePresence>
+        </div>
+    );
+};
+
+export default ContactForm;
