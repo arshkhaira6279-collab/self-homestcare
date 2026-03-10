@@ -15,19 +15,19 @@ import {
 
 const testimonials = [
     {
-        quote: "Safe Homenest Care has been an absolute blessing for our family. The team treats my mother with such genuine respect and warmth, and for the first time in years, she truly looks forward to her morning visits. They don't just provide a service; they provide companionship and dignity.",
-        author: "Penelope W.",
+        quote: "Safe Homenest Care has been a blessing for our family. The team treats my mother with such genuine respect and warmth. For the first time in years, she looks forward to her days again. They do not just care for her — they care about her.",
+        author: "Priya M.",
         role: "Daughter of Participant",
         category: "Family Feedback"
     },
     {
-        quote: "I was initially quite hesitant about having support workers in my home, but the team made me feel at ease from the very first day. They listen to what I actually need, adapt to my schedule, and have helped me regain my confidence in the community. It's transformed my daily life.",
+        quote: "I was nervous about having support workers in my home, but from the very first visit, they made me feel completely at ease. They listen, they adapt, and they truly understand what independence means to me. I could not ask for better care.",
         author: "James R.",
-        role: "Participant",
+        role: "NDIS Participant",
         category: "Participant Story"
     },
     {
-        quote: "As a support coordinator, I've referred several clients to Safe Homenest Care, and the feedback is consistently excellent. Their professionalism, clear communication, and the level of genuine heart they bring to every individual case truly sets them apart in the industry.",
+        quote: "As a support coordinator, I have referred many clients to Safe Homenest Care. The professionalism, communication, and genuine compassion they bring to every case sets them apart. My clients always feel heard and valued.",
         author: "Sarah K.",
         role: "Support Coordinator",
         category: "Professional Referral"

@@ -6,12 +6,12 @@ import { Quote, ChevronLeft, ChevronRight } from "lucide-react";
 
 const testimonials = [
     {
-        quote: "The care my parents receive is truly remarkable. I feel completely secure knowing they are in such professional and kind hands when I can't be there. Safe Homenest has truly been a blessing for our entire family.",
-        name: "Margaret H.",
+        quote: "Safe Homenest Care has been a blessing for our family. The team treats my mother with such genuine respect and warmth. For the first time in years, she looks forward to her days again. They do not just care for her — they care about her.",
+        name: "Priya M.",
     },
     {
-        quote: "From the very first meeting, the team showed genuine respect and warmth. They've helped me stay connected with my community and have made a massive difference in my independence and well-being.",
-        name: "Chloe B.",
+        quote: "I was nervous about having support workers in my home, but from the very first visit, they made me feel completely at ease. They listen, they adapt, and they truly understand what independence means to me. I could not ask for better care.",
+        name: "James R.",
     },
 ];
 

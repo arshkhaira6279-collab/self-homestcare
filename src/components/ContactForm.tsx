@@ -1,23 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
+import emailjs from "@emailjs/browser";
 
 const ContactForm = () => {
-    const [formData, setFormData] = useState({
-        name: "",
-        email: "",
-        phone: "",
-        message: "",
-    });
-
+    const formRef = useRef<HTMLFormElement>(null);
     const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
     const [errorMessage, setErrorMessage] = useState("");
-
-    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-        setFormData({ ...formData, [e.target.name]: e.target.value });
-    };
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -25,23 +16,16 @@ const ContactForm = () => {
         setErrorMessage("");
 
         try {
-            const response = await fetch("/api/contact", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(formData),
-            });
-
-            const data = await response.json();
-
-            if (response.ok) {
-                setStatus("success");
-                setFormData({ name: "", email: "", phone: "", message: "" });
-            } else {
-                setStatus("error");
-                setErrorMessage(data.error || "Failed to send message.");
-            }
+            await emailjs.sendForm(
+                "service_4ljc5r9",
+                "template_50751rp",
+                formRef.current!,
+                "A0E7xigqv43aKHWqy"
+            );
+            setStatus("success");
+            formRef.current?.reset();
         } catch (error) {
-            console.error(error);
+            console.error("EmailJS Error:", error);
             setStatus("error");
             setErrorMessage("Something went wrong. Please try again.");
         }
@@ -75,6 +59,7 @@ const ContactForm = () => {
                 ) : (
                     <motion.form
                         key="form"
+                        ref={formRef}
                         onSubmit={handleSubmit}
                         className="space-y-8"
                         initial={{ opacity: 0 }}
@@ -86,9 +71,7 @@ const ContactForm = () => {
                                 <input
                                     required
                                     type="text"
-                                    name="name"
-                                    value={formData.name}
-                                    onChange={handleChange}
+                                    name="from_name"
                                     placeholder="John Doe"
                                     className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200"
                                 />
@@ -98,9 +81,7 @@ const ContactForm = () => {
                                 <input
                                     required
                                     type="email"
-                                    name="email"
-                                    value={formData.email}
-                                    onChange={handleChange}
+                                    name="from_email"
                                     placeholder="john@example.com"
                                     className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200"
                                 />
@@ -113,8 +94,6 @@ const ContactForm = () => {
                                 required
                                 type="tel"
                                 name="phone"
-                                value={formData.phone}
-                                onChange={handleChange}
                                 placeholder="+61 400 000 000"
                                 className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200"
                             />
@@ -125,8 +104,6 @@ const ContactForm = () => {
                             <textarea
                                 required
                                 name="message"
-                                value={formData.message}
-                                onChange={handleChange}
                                 rows={4}
                                 placeholder="Tell us about your needs..."
                                 className="w-full px-0 py-3 bg-transparent border-b-2 border-slate-200 focus:border-primary transition-all outline-none text-slate-900 font-bold placeholder:text-slate-200 resize-none"
@@ -137,7 +114,7 @@ const ContactForm = () => {
                             <motion.div
                                 initial={{ opacity: 0, y: -10 }}
                                 animate={{ opacity: 1, y: 0 }}
-                                className="flex items-center gap-2 text-accent bg-accent/5 p-4 rounded-xl"
+                                className="flex items-center gap-2 text-red-600 bg-red-50 p-4 rounded-xl"
                             >
                                 <AlertCircle size={20} />
                                 <span className="text-sm font-bold">{errorMessage}</span>

@@ -7,34 +7,39 @@ import { ArrowRight } from "lucide-react";
 
 const services = [
     {
-        title: "Community Participation",
-        description: "Helping participants stay socially connected through events, clubs, family visits, and volunteering opportunities.",
+        title: "Assistance with Daily Living",
+        description: "Supporting participants with everyday personal care and routine activities to maintain comfort, safety, and independence.",
         image: "/sarvies-images/assistance-with-daily-living.jpg",
     },
     {
+        title: "Community Participation",
+        description: "Helping participants stay connected and engaged within their community through social events, activities, and volunteering.",
+        image: "/sarvies-images/community-participation.jpg",
+    },
+    {
         title: "Travel & Transportation Support",
-        description: "Safe, reliable travel to medical visits, therapy, shopping, education, and work — so you can go where you need to.",
+        description: "Safe and reliable assistance with travel so participants can attend medical appointments, therapy, and community activities.",
         image: "/sarvies-images/travel-transportation-support.jpg",
     },
     {
         title: "Domestic Assistance",
-        description: "A clean, organised home is the foundation of wellbeing. Helping with cleaning, laundry, and meal preparation.",
+        description: "Supporting participants to maintain a clean, safe, and healthy home environment with cleaning, laundry, and organisation.",
         image: "/sarvies-images/woman-with-laundry-basket-smiling-camera.jpg.jpeg",
     },
     {
+        title: "Life Skills Development",
+        description: "Building practical skills to increase independence and confidence — from budgeting to cooking and personal organisation.",
+        image: "/sarvies-images/life-skills-development.jpg",
+    },
+    {
         title: "Activity Participation",
-        description: "Engaging in meaningful activities, building hobbies, and participating in the things you love.",
+        description: "Supporting involvement in structured and meaningful activities that promote wellbeing, confidence, and social connection.",
         image: "/sarvies-images/activity-participation.jpg",
     },
     {
         title: "Support Coordination",
-        description: "Experienced coordinators simplifying the NDIS process, connecting you with the right providers and funding.",
+        description: "Assisting participants in understanding and implementing their NDIS plans by connecting them with suitable service providers.",
         image: "/sarvies-images/support-coordination.jpg",
-    },
-    {
-        title: "Life Skills Development",
-        description: "Building independence through practical skills for daily living, cooking, and personal organisation.",
-        image: "/sarvies-images/life-skills-development.jpg",
     },
 ];
 
@@ -68,7 +73,7 @@ const ServicesPreview = () => {
                         transition={{ delay: 0.2 }}
                         className="text-slate-700 max-w-2xl mx-auto text-lg font-bold"
                     >
-                        Every service is designed around your comfort, your preferences, and your goals.
+                        Person-centred NDIS support services designed to promote independence, dignity, and meaningful community participation.
                     </motion.p>
                 </div>
 

@@ -68,9 +68,9 @@ const AboutPreview = () => {
                                 <span className="text-gradient">Enriching Lives</span>
                             </h2>
                             <p className="text-slate-800 text-base md:text-lg leading-relaxed font-bold">
-                                Safe Homenest Care exists to empower individuals living with disability
-                                to live independent, meaningful, and fulfilling lives through person-centred
-                                support services that promote dignity, choice, and community inclusion.
+                                At Safe Homenest Care, our purpose is to empower individuals living with disability
+                                to lead independent, meaningful, and fulfilling lives through person-centred
+                                support services that promote dignity, choice, safety, and community inclusion.
                             </p>
                             <p className="text-slate-700 text-sm md:text-base leading-relaxed font-medium">
                                 We believe that quality care should never feel clinical or impersonal.

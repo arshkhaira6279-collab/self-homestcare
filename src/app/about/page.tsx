@@ -10,7 +10,8 @@ import {
     Verified,
     ShieldCheck,
     CheckCircle,
-    ArrowRight
+    ArrowRight,
+    Sparkles
 } from "lucide-react";
 
 const values = [
@@ -20,11 +21,11 @@ const values = [
     },
     {
         title: "Genuine Connection",
-        description: "We build relationships rooted in trust, empathy, and real understanding — not just provide services.",
+        description: "We do not just provide services. We build relationships rooted in trust, empathy, and real understanding.",
     },
     {
         title: "Excellence in Care",
-        description: "From our trained professionals to our tailored care plans, we hold ourselves to the highest standard.",
+        description: "From our trained professionals to our tailored care plans, we hold ourselves to the highest standard because you deserve nothing less.",
     },
     {
         title: "Cultural Respect",
@@ -68,14 +69,36 @@ export default function AboutPage() {
                         transition={{ delay: 0.1 }}
                         className="text-lg md:text-2xl text-slate-700 font-display font-bold max-w-3xl mx-auto leading-relaxed"
                     >
-                        Safe Homenest Care exists to empower individuals living with disability to live independent, meaningful,
-                        and fulfilling lives through person-centred support services that promote dignity, choice, safety, and community inclusion.
+                        Safe Homenest Care was founded on the belief that quality care should never feel clinical or impersonal. We are a dedicated team of professionals who bring warmth, expertise, and heart into every home we serve.
                     </motion.p>
                 </div>
             </section>
 
-            {/* Mission & Vision */}
+            {/* Our Purpose */}
             <section className="py-24 bg-white relative">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        className="max-w-4xl mx-auto text-center space-y-6"
+                    >
+                        <div className="inline-flex items-center gap-2 bg-primary/10 px-4 py-2 rounded-full border border-primary/5 mb-4">
+                            <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                            <span className="text-primary text-[10px] font-bold uppercase tracking-widest">Our Purpose</span>
+                        </div>
+                        <h2 className="text-3xl md:text-5xl font-black font-display text-slate-900 tracking-tight">
+                            Empowering <span className="text-primary italic">Independent Lives</span>
+                        </h2>
+                        <p className="text-slate-700 text-lg md:text-xl leading-relaxed font-bold max-w-3xl mx-auto">
+                            At Safe Homenest Care, our purpose is to empower individuals living with disability to lead independent, meaningful, and fulfilling lives. We deliver person-centred support services that promote dignity, choice, safety, and community inclusion. Our commitment is to provide compassionate, culturally respectful, and high-quality care tailored to each participant&apos;s unique goals and needs.
+                        </p>
+                    </motion.div>
+                </div>
+            </section>
+
+            {/* Mission & Vision */}
+            <section className="py-24 bg-slate-50 relative">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
 
@@ -91,9 +114,7 @@ export default function AboutPage() {
                             </div>
                             <h2 className="text-3xl font-black font-display text-slate-900 mb-6 tracking-tight">Our Mission</h2>
                             <p className="text-slate-700 text-lg leading-relaxed font-bold">
-                                To deliver high-quality, person-centred disability support services that promote independence,
-                                wellbeing, and social inclusion through compassionate, culturally respectful care tailored
-                                to each participant&apos;s goals.
+                                Safe Homenest Care is committed to delivering high-quality, person-centred NDIS support services that promote independence, wellbeing, and social inclusion. We work in partnership with participants and families to provide safe, compassionate, and culturally respectful care tailored to each individual&apos;s unique goals and needs.
                             </p>
                         </motion.div>
 
@@ -110,11 +131,50 @@ export default function AboutPage() {
                             </div>
                             <h2 className="text-3xl font-black font-display text-slate-900 mb-6 tracking-tight">Our Vision</h2>
                             <p className="text-slate-700 text-lg leading-relaxed font-bold">
-                                To create an inclusive community where individuals living with disability feel empowered,
-                                respected, and supported to live independent and meaningful lives with dignity and choice.
+                                To create an inclusive community where individuals living with disability feel empowered, respected, and supported to live independent and meaningful lives with dignity and choice.
                             </p>
                         </motion.div>
 
+                    </div>
+                </div>
+            </section>
+
+            {/* Why We Care */}
+            <section className="py-24 bg-white">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                        <motion.div
+                            initial={{ opacity: 0, scale: 0.95 }}
+                            whileInView={{ opacity: 1, scale: 1 }}
+                            viewport={{ once: true }}
+                            className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100"
+                        >
+                            <img
+                                src="/sarvies-images/aboutus.webp"
+                                alt="Support worker helping participant with cooking and life skills"
+                                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
+                            />
+                        </motion.div>
+                        <motion.div
+                            initial={{ opacity: 0, x: 20 }}
+                            whileInView={{ opacity: 1, x: 0 }}
+                            viewport={{ once: true }}
+                            className="space-y-6"
+                        >
+                            <div className="space-y-3">
+                                <span className="text-primary font-bold uppercase text-[10px] tracking-widest">Why We Care</span>
+                                <h2 className="text-4xl md:text-5xl font-black font-display text-slate-900 leading-tight tracking-tight">
+                                    Person-Centred, <br />
+                                    <span className="text-primary italic">Culturally Respectful</span>
+                                </h2>
+                            </div>
+                            <p className="text-slate-700 text-lg leading-relaxed font-bold">
+                                We started Safe Homenest Care because we saw too many people receiving care that overlooked the most important thing: the person.
+                            </p>
+                            <p className="text-slate-600 text-base leading-relaxed font-medium">
+                                Behind every care plan is a life worth celebrating, a story worth hearing, and a future worth building. That is what drives us every single day. Our approach is simple: we listen first, understand deeply, and deliver care that genuinely transforms lives.
+                            </p>
+                        </motion.div>
                     </div>
                 </div>
             </section>
@@ -154,46 +214,6 @@ export default function AboutPage() {
                                 <p className="text-slate-600 text-sm leading-relaxed font-medium">{value.description}</p>
                             </motion.div>
                         ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* Approach to Care */}
-            <section className="py-24 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                        <motion.div
-                            initial={{ opacity: 0, scale: 0.95 }}
-                            whileInView={{ opacity: 1, scale: 1 }}
-                            viewport={{ once: true }}
-                            className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100"
-                        >
-                            <img
-                                src="/sarvies-images/aboutus.webp"
-                                alt="Support worker helping participant with cooking and life skills"
-                                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
-                            />
-                        </motion.div>
-                        <motion.div
-                            initial={{ opacity: 0, x: 20 }}
-                            whileInView={{ opacity: 1, x: 0 }}
-                            viewport={{ once: true }}
-                            className="space-y-6"
-                        >
-                            <div className="space-y-3">
-                                <span className="text-primary font-bold uppercase text-[10px] tracking-widest">Our Approach</span>
-                                <h2 className="text-4xl md:text-5xl font-black font-display text-slate-900 leading-tight tracking-tight">
-                                    Person-Centred, <br />
-                                    <span className="text-primary italic">Culturally Respectful</span>
-                                </h2>
-                            </div>
-                            <p className="text-slate-700 text-lg leading-relaxed font-bold">
-                                We believe that quality care should never feel clinical or impersonal. Behind every care plan is a life worth celebrating.
-                            </p>
-                            <p className="text-slate-600 text-base leading-relaxed font-medium">
-                                Our approach is rooted in cultural respect and sensitivity. We listen first, understand deeply, and deliver care that genuinely transforms lives while honouring diverse backgrounds.
-                            </p>
-                        </motion.div>
                     </div>
                 </div>
             </section>

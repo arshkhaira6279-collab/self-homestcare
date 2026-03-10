@@ -30,23 +30,11 @@ const Hero = () => {
                     className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center z-10"
                 >
                     <h1 className="text-4xl leading-[1.2] font-normal tracking-tight mb-10 text-slate-900 max-w-[320px] mx-auto">
-                        Providing the
-                        <img
-                            alt="Daily Living Support"
-                            className="inline-block align-middle h-9 w-9 ring-1 ring-slate-200 object-cover rounded-xl mx-2 shadow-lg relative -top-0.5"
-                            src="/sarvies-images/assistance-with-daily-living.jpg"
-                        />
-                        best
+                        Providing the best
                         <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#065AA2] to-[#60922B] font-bold mx-1">
                             home care
                         </span>
-                        for your
-                        <img
-                            alt="Community Participation"
-                            className="inline-block align-middle h-9 w-11 ring-1 ring-slate-200 object-cover rounded-xl mx-2 shadow-lg relative -top-0.5"
-                            src="/sarvies-images/community-participation.jpg"
-                        />
-                        independence
+                        for your independence
                     </h1>
                     <Link href="/contact" className="flex justify-center">
                         <motion.button
@@ -93,23 +81,11 @@ const Hero = () => {
                         className="max-w-5xl text-center py-24"
                     >
                         <h1 className="sm:text-5xl md:text-6xl lg:text-7xl leading-[1.15] text-4xl font-normal tracking-tight mb-14 text-slate-900">
-                            Providing the
-                            <img
-                                alt="Daily Living Support"
-                                className="inline-block align-middle h-10 w-10 sm:h-12 sm:w-12 md:h-16 md:w-20 ring-1 ring-slate-200 object-cover rounded-2xl mx-4 shadow-2xl transition-transform hover:scale-110 duration-500 relative -top-1"
-                                src="/sarvies-images/assistance-with-daily-living.jpg"
-                            />
-                            best
+                            Providing the best
                             <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#065AA2] to-[#60922B] font-bold px-1">
                                 home care
                             </span>
-                            for your
-                            <img
-                                alt="Community Participation"
-                                className="inline-block align-middle h-10 w-12 sm:h-12 sm:w-16 md:h-16 md:w-24 ring-1 ring-slate-200 object-cover rounded-2xl mx-4 shadow-2xl transition-transform hover:scale-110 duration-500 relative -top-1"
-                                src="/sarvies-images/community-participation.jpg"
-                            />
-                            independence
+                            for your independence
                         </h1>
                         <Link href="/contact" className="flex justify-center">
                             <motion.button

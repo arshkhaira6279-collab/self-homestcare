@@ -1,28 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Home, Heart, Users, Award } from "lucide-react";
+import { Heart, Users, MessageSquare, Clock } from "lucide-react";
 
 const reasons = [
     {
-        title: "A home more than just a shelter",
-        description: "Our care environment feels like home — warm, inviting, and built around your comfort.",
-        icon: Home,
-    },
-    {
-        title: "Extending comfort, love and warmth",
-        description: "We provide care with genuine empathy, warmth, and unwavering dedication.",
+        title: "Truly Personalised Care",
+        description: "No two people are the same, and neither are our care plans. We take the time to understand your life, your preferences, and your goals before creating a plan that fits you perfectly.",
         icon: Heart,
     },
     {
-        title: "Accepting people from all backgrounds",
-        description: "Inclusive, culturally respectful care for individuals from every walk of life.",
+        title: "Qualified and Compassionate Team",
+        description: "Every member of our team is carefully selected not just for their qualifications, but for their genuine desire to make a difference. Ongoing training ensures we always deliver care at the highest standard.",
         icon: Users,
     },
     {
-        title: "Committed to quality standards",
-        description: "Dedicated to meeting the highest disability support standards and best practices.",
-        icon: Award,
+        title: "Transparent Communication",
+        description: "You will always know what is happening and why. We keep you, your family, and your care team informed every step of the way with clear, honest, and timely communication.",
+        icon: MessageSquare,
+    },
+    {
+        title: "Available When You Need Us",
+        description: "Life does not follow a schedule, and neither do we. Our flexible care arrangements and responsive support team ensure you always have someone to rely on when it matters most.",
+        icon: Clock,
     },
 ];
 

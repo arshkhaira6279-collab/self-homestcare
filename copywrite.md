@@ -23,13 +23,17 @@
 
 Safe Homenest Care was founded on the belief that quality care should never feel clinical or impersonal. We are a dedicated team of professionals who bring warmth, expertise, and heart into every home we serve. Our approach is simple: we listen first, understand deeply, and deliver care that genuinely transforms lives.
 
+### Our Purpose
+
+At Safe Homenest Care, our purpose is to empower individuals living with disability to lead independent, meaningful, and fulfilling lives. We deliver person-centred support services that promote dignity, choice, safety, and community inclusion. Our commitment is to provide compassionate, culturally respectful, and high-quality care tailored to each participant's unique goals and needs.
+
 ### Our Mission
 
-To empower individuals to live with confidence, comfort, and dignity in the place they call home, through personalised care that adapts to their unique needs and aspirations.
+Safe Homenest Care is committed to delivering high-quality, person-centred NDIS support services that promote independence, wellbeing, and social inclusion. We work in partnership with participants and families to provide safe, compassionate, and culturally respectful care tailored to each individual's unique goals and needs.
 
 ### Our Vision
 
-A community where every person, regardless of age or ability, has access to care that feels like family and support that feels like home.
+To create an inclusive community where individuals living with disability feel empowered, respected, and supported to live independent and meaningful lives with dignity and choice.
 
 ### Why We Care
 
@@ -47,37 +51,88 @@ We started Safe Homenest Care because we saw too many people receiving care that
 
 ## 3. Services Section
 
-### Community Nursing
+At Safe Homenest Care, we provide person-centred NDIS support services designed to promote independence, dignity, and meaningful community participation.
 
-Your health matters, and it should not be complicated. Our registered community nurses deliver clinical care in the comfort of your home, from wound management and medication support to chronic condition monitoring. We coordinate closely with your doctors and specialists so you receive seamless, consistent care without the stress of hospital visits. You stay where you are most comfortable. We bring the expertise to you.
+### Assistance with Daily Living (ADLs)
 
-### Personal Care
+We support participants with everyday personal care and routine activities to maintain comfort, safety, and independence. This may include:
 
-Daily routines should feel natural, not intrusive. Our personal care professionals assist with bathing, grooming, dressing, and mobility with the utmost sensitivity and respect. We take the time to understand your preferences, your pace, and your comfort level, because care should always feel personal. Your dignity is never an afterthought. It is our starting point.
+- Showering, grooming and dressing
+- Toileting and hygiene support
+- Meal preparation and feeding assistance
+- Medication reminders
+- Mobility and transfers
 
-### Disability Support
+Our team ensures respectful, private, and culturally sensitive care at all times.
 
-Living with a disability should never mean living without choice. Our disability support workers help you build the skills, confidence, and connections you need to live the life you envision. Whether it is community access, skill development, or simply having someone in your corner, we provide support that empowers rather than limits. Your goals become our goals. Together, we make them happen.
+### Community Participation
 
-### Respite Care
+We help participants stay connected and engaged within their community. Support may include:
 
-Caring for a loved one is rewarding, but it can also be exhausting. Our respite care gives families and primary carers the break they need, knowing their loved one is in safe and compassionate hands. Whether for a few hours or a few days, we step in with the same warmth and attentiveness your family member is used to. Rest easy. We have got this.
+- Attending social events and cultural programs
+- Going to recreational activities
+- Visiting friends and family
+- Joining clubs, classes, or volunteering
+
+Our goal is to reduce isolation and build confidence in social settings.
+
+### Travel & Transportation Support
+
+We provide safe and reliable assistance with travel so participants can attend:
+
+- Medical appointments
+- Therapy sessions
+- Community activities
+- Shopping trips
+- Work or education programs
+
+We ensure safe transfers and comfortable transport arrangements.
 
 ### Domestic Assistance
 
-A clean, organised home is the foundation of wellbeing. Our domestic assistance team helps with household tasks, including cleaning, laundry, meal preparation, and grocery shopping, so you can focus on what truly matters. We work around your schedule and preferences, treating your home with the same care and respect you do. It is your space. We simply help you enjoy it more.
+We support participants to maintain a clean, safe, and healthy home environment. Services may include:
+
+- Light cleaning
+- Laundry
+- Dishwashing
+- Changing bed linens
+- Basic household organisation
+
+We encourage participants to be involved where possible to build independence.
+
+### Life Skills Development
+
+We help participants build practical skills to increase independence and confidence. This may include:
+
+- Budgeting and money management
+- Cooking and meal planning
+- Personal organisation
+- Communication skills
+- Decision-making skills
+
+We focus on capacity building tailored to each participant's goals.
+
+### Activity Participation
+
+We support involvement in structured and meaningful activities that promote wellbeing, such as:
+
+- Creative programs
+- Fitness and wellbeing activities
+- Cultural programs
+- Skill-based workshops
+
+These activities enhance confidence, independence, and social connection.
 
 ### Support Coordination
 
-Navigating the NDIS can feel overwhelming. Our experienced support coordinators simplify the process, helping you understand your plan, connect with the right providers, and make the most of your funding. We advocate for your needs and ensure every dollar works toward your goals. You should not have to figure it out alone, and with us, you never will.
+We assist participants in understanding and implementing their NDIS plans by:
 
-### Continence Care
+- Connecting them with suitable service providers
+- Coordinating supports
+- Monitoring progress toward goals
+- Ensuring services meet their needs
 
-We understand that continence challenges can feel deeply personal and difficult to discuss. Our trained professionals approach every conversation and every service with discretion, compassion, and clinical expertise. From assessment and product selection to ongoing management, we provide comprehensive continence care that restores comfort and confidence. Your wellbeing is always handled with the sensitivity it deserves.
-
-### Training Programs
-
-Knowledge builds confidence, and confidence changes lives. Our training programs equip participants, families, and carers with practical skills and understanding across areas like first aid, manual handling, and daily living support. Each program is designed to be accessible, engaging, and genuinely useful. Because when you feel prepared, everything else becomes a little easier.
+We work closely with participants and families to make the process simple and stress-free.
 
 ---
 

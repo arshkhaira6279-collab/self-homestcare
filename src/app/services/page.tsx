@@ -13,65 +13,58 @@ import {
     Palette,
     CheckCircle2,
     ArrowRight,
-    ShieldCheck
+    HandHelping
 } from "lucide-react";
 
 const services = [
     {
-        title: "Community Participation",
-        description: "Helping participants stay socially connected through events, clubs, family visits, and volunteering opportunities. Our disability support workers help you build the skills and connections you need.",
-        icon: Users,
-        highlights: ["Skill Development", "Community Access", "Social Connections", "Independence Building", "Goal Achievement"],
+        title: "Assistance with Daily Living (ADLs)",
+        description: "We support participants with everyday personal care and routine activities to maintain comfort, safety, and independence. Our team ensures respectful, private, and culturally sensitive care at all times.",
+        icon: HandHelping,
+        highlights: ["Showering, Grooming & Dressing", "Toileting & Hygiene Support", "Meal Preparation & Feeding", "Medication Reminders", "Mobility & Transfers"],
         image: "/sarvies-images/assistance-with-daily-living.jpg"
     },
     {
+        title: "Community Participation",
+        description: "We help participants stay connected and engaged within their community. Our goal is to reduce isolation and build confidence in social settings.",
+        icon: Users,
+        highlights: ["Social Events & Cultural Programs", "Recreational Activities", "Visiting Friends & Family", "Clubs, Classes & Volunteering", "Confidence Building"],
+        image: "/sarvies-images/community-participation.jpg"
+    },
+    {
         title: "Travel & Transportation Support",
-        description: "Safe, reliable travel to medical visits, therapy, shopping, education, and work. We ensure you get where you need to be safely and comfortably.",
+        description: "We provide safe and reliable assistance with travel so participants can get where they need to be safely and comfortably.",
         icon: Car,
-        highlights: ["Medical Appointments", "Social Outings", "Shopping Trips", "Therapy Sessions", "Safe Transport"],
+        highlights: ["Medical Appointments", "Therapy Sessions", "Community Activities", "Shopping Trips", "Work or Education Programs"],
         image: "/sarvies-images/travel-transportation-support.jpg"
     },
     {
         title: "Domestic Assistance",
-        description: "A clean, organised home is the foundation of wellbeing. Our domestic assistance team helps with household tasks, including cleaning, laundry, meal preparation, and grocery shopping.",
+        description: "We support participants to maintain a clean, safe, and healthy home environment. We encourage participants to be involved where possible to build independence.",
         icon: Home,
-        highlights: ["Cleaning & Organisation", "Laundry & Ironing", "Meal Preparation", "Grocery Shopping", "Housekeeping"],
+        highlights: ["Light Cleaning", "Laundry", "Dishwashing", "Changing Bed Linens", "Basic Household Organisation"],
         image: "/sarvies-images/woman-with-laundry-basket-smiling-camera.jpg.jpeg"
     },
     {
+        title: "Life Skills Development",
+        description: "We help participants build practical skills to increase independence and confidence. We focus on capacity building tailored to each participant's goals.",
+        icon: BookOpen,
+        highlights: ["Budgeting & Money Management", "Cooking & Meal Planning", "Personal Organisation", "Communication Skills", "Decision-Making Skills"],
+        image: "/sarvies-images/life-skills-development.jpg"
+    },
+    {
         title: "Activity Participation",
-        description: "Engaging in meaningful activities, building hobbies, and participating in the things you love. Our respite care gives families a break while you enjoy personalized support.",
-        icon: Heart,
-        highlights: ["Short-term Stays", "In-home Respite", "Emergency Support", "Carer Wellbeing", "Safe Environment"],
+        description: "We support involvement in structured and meaningful activities that promote wellbeing. These activities enhance confidence, independence, and social connection.",
+        icon: Palette,
+        highlights: ["Creative Programs", "Fitness & Wellbeing Activities", "Cultural Programs", "Skill-Based Workshops", "Social Connection"],
         image: "/sarvies-images/activity-participation.jpg"
     },
     {
         title: "Support Coordination",
-        description: "Navigating the NDIS can feel overwhelming. Our experienced support coordinators simplify the process, helping you understand your plan and connect with the right providers.",
+        description: "We assist participants in understanding and implementing their NDIS plans. We work closely with participants and families to make the process simple and stress-free.",
         icon: ClipboardCheck,
-        highlights: ["Plan Management", "Connecting Providers", "Advocacy", "Funding Optimization", "Service Monitoring"],
+        highlights: ["Connecting with Service Providers", "Coordinating Supports", "Monitoring Progress Toward Goals", "Ensuring Services Meet Needs", "Plan Implementation"],
         image: "/sarvies-images/support-coordination.jpg"
-    },
-    {
-        title: "Community Nursing",
-        description: "Your health matters. Our registered community nurses deliver clinical care in the comfort of your home, from wound management to chronic condition monitoring.",
-        icon: ShieldCheck,
-        highlights: ["Wound Management", "Medication Support", "Chronic Condition Monitoring", "Post-Hospital Care", "Clinical Assessments"],
-        image: "/sarvies-images/aifaceswap-raw_cbfbec88ddafafb7db5bd6eab672efc6.png"
-    },
-    {
-        title: "Personal Care",
-        description: "Daily routines should feel natural. Our personal care professionals assist with bathing, grooming, dressing, and mobility with the utmost sensitivity and respect.",
-        icon: Heart,
-        highlights: ["Showering & Grooming", "Toileting & Hygiene", "Dressing Assistance", "Medication Reminders", "Mobility Support"],
-        image: "/sarvies-images/domestic-assistance.jpg"
-    },
-    {
-        title: "Life Skills Development",
-        description: "Knowledge builds confidence. Our training programs equip participants and families with practical skills for daily living and independence.",
-        icon: BookOpen,
-        highlights: ["First Aid Training", "Manual Handling", "Daily Living Skills", "Carer Education", "Accessible Learning"],
-        image: "/sarvies-images/life-skills-development.jpg"
     },
 ];
 
@@ -104,8 +97,8 @@ export default function ServicesPage() {
                         transition={{ delay: 0.1 }}
                         className="text-lg md:text-2xl text-slate-700 font-display font-bold max-w-3xl mx-auto leading-relaxed"
                     >
-                        High-quality, person-centred disability support services that promote independence,
-                        wellbeing, and social inclusion through compassionate, culturally respectful care.
+                        Person-centred NDIS support services designed to promote independence,
+                        dignity, and meaningful community participation.
                     </motion.p>
                 </div>
             </section>
@@ -177,7 +170,7 @@ export default function ServicesPage() {
                             Need Help With Your Care Plan?
                         </h2>
                         <p className="text-lg md:text-xl text-slate-700 font-display font-bold max-w-3xl mx-auto leading-relaxed">
-                            Our experienced support coordinators can help you understand your plan, connect with the right providers, and make the most of your funding. No jargon. Just honest, caring support.
+                            Whether you are exploring your options, transitioning providers, or starting your NDIS plan, we are here to guide you with patience and expertise. No jargon. Just honest, caring support.
                         </p>
                         <div className="flex justify-center pt-4">
                             <Link
