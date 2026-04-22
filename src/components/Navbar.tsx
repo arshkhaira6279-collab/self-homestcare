@@ -69,9 +69,9 @@ const Navbar = () => {
                             +61 493 012 435
                         </a>
                         <div className="w-px h-3 bg-slate-200"></div>
-                        <a href="mailto:info@safehomenest.com.au" className="flex items-center gap-1.5 text-slate-500 text-[11px]">
+                        <a href="mailto:Services@safehomenestcare.com.au" className="flex items-center gap-1.5 text-slate-500 text-[11px]">
                             <Mail size={11} />
-                            info@safehomenest.com.au
+                            Services@safehomenestcare.com.au
                         </a>
                     </div>
 
@@ -170,9 +170,9 @@ const Navbar = () => {
                                     ))}
 
                                     <div className="border-t border-slate-100 pt-6 mt-6 space-y-4">
-                                        <a href="mailto:info@safehomenest.com.au" className="flex items-center gap-3 text-sm text-slate-600 font-medium py-2 px-4 hover:text-primary transition-colors">
+                                        <a href="mailto:Services@safehomenestcare.com.au" className="flex items-center gap-3 text-sm text-slate-600 font-medium py-2 px-4 hover:text-primary transition-colors">
                                             <Mail size={18} className="text-secondary-600" />
-                                            info@safehomenest.com.au
+                                            Services@safehomenestcare.com.au
                                         </a>
                                         <a href="tel:+61493012435" className="flex items-center gap-3 text-sm text-slate-600 font-medium py-2 px-4 hover:text-primary transition-colors">
                                             <Phone size={18} className="text-primary" />

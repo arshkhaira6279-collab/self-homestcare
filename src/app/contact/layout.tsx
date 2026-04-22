@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
     title: "Contact Us — Get in Touch",
-    description: "Contact Safe Homenest Care for NDIS support and disability care services in Perth, WA. Call +61 493 012 435 or email info@safehomenest.com.au. We respond within 24 hours.",
+    description: "Contact Safe Homenest Care for NDIS support and disability care services in Perth, WA. Call +61 493 012 435 or email Services@safehomenestcare.com.au. We respond within 24 hours.",
     alternates: {
         canonical: "https://safehomenest.com.au/contact",
     },

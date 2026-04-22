@@ -86,7 +86,7 @@ export default function RootLayout({
     description: "Personalised NDIS support and home care services in Perth, WA. Person-centred disability support promoting independence, dignity, and comfort.",
     url: "https://safehomenest.com.au",
     telephone: "+61493012435",
-    email: "info@safehomenest.com.au",
+    email: "Services@safehomenestcare.com.au",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Aveley",

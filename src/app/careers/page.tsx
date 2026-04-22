@@ -165,7 +165,7 @@ export default function CareersPage() {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
                             <a
-                                href="mailto:info@safehomenest.com.au"
+                                href="mailto:Services@safehomenestcare.com.au"
                                 className="bg-white text-slate-950 border border-slate-200 px-10 py-5 rounded-full font-bold shadow-sm hover:shadow-md hover:scale-105 transition-all flex items-center justify-center gap-3 text-lg group"
                             >
                                 Send Your Resume

@@ -109,7 +109,7 @@ const Footer = () => {
                                 <div className="w-8 h-8 rounded-full bg-white border border-slate-100 flex items-center justify-center shrink-0">
                                     <Mail size={16} className="text-primary" />
                                 </div>
-                                info@safehomenest.com.au
+                                Services@safehomenestcare.com.au
                             </li>
                         </ul>
                     </motion.div>
